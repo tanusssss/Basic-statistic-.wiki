@@ -1,6 +1,5 @@
 # Welcome to the Basic-statistic- wiki!
 
-https://drive.google.com/file/d/1oAMMLDdfCjiSXEdDo0tRkHvuZLJqcMpQ/view?usp=sharing 
 [basic statistic : access pdf here ]
 
 https://drive.google.com/file/d/1AtJWvJAHFVG5U0aGipPA9CwgnadBqb4i/view?usp=sharing, 
